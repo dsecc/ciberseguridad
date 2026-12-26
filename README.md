@@ -1,8 +1,20 @@
-# Estudio
+# Ciberseguridad
 
-Repositorio de estudio y práctica en ciberseguridad: laboratorios propios, writeups y notas técnicas.
+Mis labs, write-ups y reportes.
 
 ## Labs
 
-- [`labs/l2-attacks-lab`](labs/l2-attacks-lab) — Laboratorio de ataques de Capa 2 sobre una red segmentada (LAN / DMZ / Bastión) detrás de pfSense.
-  - [Parte 1 — ARP Spoofing y sniffing de credenciales](labs/l2-attacks-lab/parte-1-arp-spoofing-y-sniffing-tls.md)
+Laboratorios que armo yo.
+
+Ataques de capa 2 con pfSense:
+
+- [Parte 1: ARP spoofing](labs/l2-attacks-lab/parte-1-arp-spoofing-y-sniffing-tls.md)
+- [Parte 3: DHCP falso, sin ARP](labs/l2-attacks-lab/parte-3-dhcp-rogue-sin-arp.md)
+
+## [Reportes](reportes)
+
+Qué encontré y cómo se arregla.
+
+## [Write-ups](writeups)
+
+Máquinas de Hack The Box, TryHackMe y otros.
