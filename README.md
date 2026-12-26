@@ -15,6 +15,8 @@ Ataques de capa 2 con pfSense:
 
 Qué encontré y cómo se arregla.
 
+- [Ataques de capa 2](reportes/ataques-capa-2.md)
+
 ## [Write-ups](writeups)
 
 Máquinas de Hack The Box, TryHackMe y otros.
